@@ -9,7 +9,7 @@ android {
     compileSdk = 34
     
     defaultConfig {
-        applicationId = "apw.sec.android.gallery"
+        applicationId = "com.ryoiki_tenkai.gellary"
         minSdk = 27
         targetSdk = 34
         versionCode = 1620
